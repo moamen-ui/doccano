@@ -1,0 +1,21 @@
+export default {
+  continue: 'متابعة',
+  yes: 'نعم',
+  all: 'الكل',
+  save: 'حفظ',
+  edit: 'تعديل',
+  create: 'إنشاء',
+  cancel: 'إلغاء',
+  close: 'إغلاق',
+  upload: 'رفع',
+  add: 'إضافة',
+  delete: 'حذف',
+  deleteAll: 'حذف الكل',
+  search: 'بحث',
+  name: 'الاسم',
+  import: 'استيراد',
+  export: 'تصدير',
+  description: 'الوصف',
+  type: 'النوع',
+  loading: 'جارٍ التحميل... يُرجى الانتظار'
+}

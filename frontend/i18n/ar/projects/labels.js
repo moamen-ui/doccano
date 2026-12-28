@@ -1,0 +1,20 @@
+export default {
+  labels: 'التسميات',
+  shortkey: 'الاختصار',
+  color: 'اللون',
+  createLabel: 'إنشاء تسمية',
+  importLabels: 'استيراد التسميات',
+  exportLabels: 'تصدير التسميات',
+  labelName: 'اسم التسمية',
+  labelMessage: 'اسم التسمية مطلوب',
+  createLink: 'إنشاء علاقة',
+  linkName: 'اسم العلاقة',
+  linkMessage: 'اسم العلاقة مطلوب',
+  key: 'الاختصار',
+  deleteLabel: 'حذف التسمية',
+  deleteMessage: 'هل أنت متأكد من رغبتك في حذف هذه التسميات من هذا المشروع؟',
+  importTitle: 'رفع التسميات',
+  importMessage1: 'مثال على الصيغة',
+  importMessage2: 'اختيار ملف',
+  filePlaceholder: 'الملف'
+}

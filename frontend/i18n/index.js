@@ -23,6 +23,12 @@ export default {
       code: 'de',
       iso: 'de-DE',
       file: 'de'
+    },
+    {
+      name: 'العربية',
+      code: 'ar',
+      iso: 'ar',
+      file: 'ar'
     }
   ],
   lazy: true,

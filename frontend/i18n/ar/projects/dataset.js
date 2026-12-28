@@ -1,0 +1,22 @@
+export default {
+  dataset: 'مجموعة البيانات',
+  actions: 'الإجراءات',
+  importDataset: 'استيراد مجموعة البيانات',
+  exportDataset: 'تصدير مجموعة البيانات',
+  text: 'النص',
+  metadata: 'البيانات الوصفية',
+  action: 'الإجراء',
+  annotate: 'توسيم',
+  importDataTitle: 'استيراد مجموعة البيانات',
+  importDataMessage1: 'اختيار صيغة الملف',
+  importDataMessage2: 'اختيار الملفات',
+  importDataPlaceholder: 'الملف',
+  exportDataTitle: 'تصدير مجموعة البيانات',
+  exportDataMessage: 'اختيار صيغة الملف',
+  exportDataMessage2: 'اختيار اسم الملف',
+  deleteDocumentsTitle: 'حذف المستند',
+  deleteDocumentsMessage: 'هل أنت متأكد من رغبتك في حذف العناصر المحددة ({number}) من هذا المشروع؟',
+  deleteBulkDocumentsTitle: 'حذف جميع المستندات',
+  deleteBulkDocumentsMessage: 'هل أنت متأكد من رغبتك في حذف جميع المستندات من هذا المشروع؟',
+  pageText: '{0}-{1} من {2}'
+}
